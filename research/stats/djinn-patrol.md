@@ -1,0 +1,9 @@
+- words: 95,471
+- paragraphs: 3,219; median words per paragraph 20, mean 29.7; paragraphs of one sentence: 32.6%
+- sentences: 8,098; mean length 11.8 words, median 9, longest 91
+- sentences of 3 words or fewer: 11.6%; of 8 or fewer: 44.7%; of 30 or more: 5.0%; of 50 or more: 0.5%
+- short sentence (<=8) straight after a long one (>=25): 202 times, 2.5% of sentences
+- paragraphs that open with a quotation mark: 46.6%; words inside them: 30.9%
+- first-person pronouns 4,271 vs third-person 5,030; present-tense markers 2,108 vs past 917
+- semicolons 160; colons 84; dashes 213; exclamation marks 28; question marks 852; ellipses 20
+- italics or emphasis cannot be seen in plain text
