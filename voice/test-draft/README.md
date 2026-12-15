@@ -1,5 +1,17 @@
 # The test draft
 
+**15 December, later.** Mo read `oliveppu-test-draft.md` and rejected it
+in full: the same machine writing with the same sentences, no emotion,
+no layering, no subtext, no feel; a child's story-writing. He is right.
+The desk kept the 14 December draft's scenes and beats and re-cut the
+sentences, which is a transcription, and the eight books do not work by
+scenes and beats. `sample-bastin.md` is the desk's second attempt: one
+stretch of one morning in one head, written from nothing, with none of
+the old draft's lines kept. It is the only file here that should be
+read. The rest stays as a record of the failure.
+
+---
+
 Written by the desk on 15 December 2026 at Mo's request: the same
 prologue and six chapters as his machine draft of 14 December
 (`../../research/earlier-work/sources/novel-draft1-first-half-15dec.md`),
