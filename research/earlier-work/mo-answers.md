@@ -58,3 +58,26 @@ like a fool; for the first half of the book he is only a rich poser. The
 book is the bond between a boy and his father's younger brother and their
 local life; the story runs underneath as an event. The real, layered
 life is what is to be written.
+
+## 15 December, night, on the desk's two attempts
+
+The six-chapter test draft (`voice/test-draft/oliveppu-test-draft.md`):
+rejected in full. Mo: the same machine writing given back with the same
+sentences; no emotion, no layering, no subtext, no feel; story-writing
+of the kind anyone learning English in fifth class does; he had asked
+for the opposite of story-writing.
+
+The single sample, Bastin's morning (`voice/test-draft/sample-bastin.md`):
+good; the desk is getting much better; many things in it he liked. Two
+additions he wants, in his words as near as the desk can give them:
+
+1. **Detailing builds the character.** The blue shirt, the trousers, the
+   things he sees going down to the car at Kadavanthra: these are good
+   and the reader enjoys them. But the reader has to figure the man out,
+   so when he is first spoken of, something of his own must be there at
+   once. Then the small things he does. That is how the subtext comes in;
+   it is his nature being told.
+2. **A reason to read.** As it stands it reads pleasantly, and the reader
+   travels with him, which is right. But the reason to read is missing
+   again. The reader must also be given a reason to turn the page, and
+   that has to be built in from the start.
