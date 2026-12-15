@@ -158,3 +158,5 @@ the treatments as the first things a fresh reader looks for; the chat's
 twelve rules and eight bans where they say something the charter did not;
 and a section on the two worlds as they stand, with the first open
 question above.
+
+- `readings/novel-draft1.md`: the machine-written English draft of 14 December, prologue and six chapters, read 15 December against the eight books. `mo-answers.md`: Mo's corrections, which outrank everything else here.
