@@ -36,3 +36,17 @@ reads all the part notes together with the sentence statistics
 
 Quotes are kept to a handful of short spans per book. The notes describe
 what the prose does; they do not reproduce it.
+
+## The frameworks
+
+Three talks with ChatGPT, condensed in `frameworks/`, and the desk's
+digest of what it will use in `frameworks/README.md`: eight working
+documents, the two-strand architecture, the tests run on the desk's own
+pages, and the reading list.
+
+## The sentences
+
+`craft/`: one close reading per book, sentence by sentence, of a long
+passage, a run that refuses rest and a dialogue; the measurement script
+`checks/prose_markers.py` for the suspected machine habits; and the desk's
+own notes on how the sentence is made and where a machine goes wrong.
