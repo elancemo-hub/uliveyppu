@@ -46,7 +46,10 @@ pages, and the reading list.
 
 ## The sentences
 
-`craft/`: one close reading per book, sentence by sentence, of a long
-passage, a run that refuses rest and a dialogue; the measurement script
-`checks/prose_markers.py` for the suspected machine habits; and the desk's
-own notes on how the sentence is made and where a machine goes wrong.
+`craft/readings/`: one close reading per book, sentence by sentence, of a
+long passage, a run that refuses rest and a dialogue, with the fourteen
+suspected machine habits tested against the whole book.
+`craft/markers-table.md`: the eight books measured with
+`checks/prose_markers.py`. `craft/the-sentence.md`: the desk's note on how
+the sentence is made in these books. `craft/why-the-machine-fails.md`: the
+desk's account of itself.
