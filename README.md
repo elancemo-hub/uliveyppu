@@ -14,7 +14,7 @@ This repository is the desk's work before and during the writing.
   `research/README.md` is the map.
 - `checks/` — scripts: `epub2txt.py`, `chunk.py`, `prose_stats.py`,
   `prose_markers.py` (stdlib Python, run with `python3 -I`).
-- `voice/` — the style of our own: `voice/charter.md`, version 0.1,
+- `voice/` — the style of our own: `voice/charter.md`, version 0.2,
   proposed by the desk and waiting for Mo; `voice/README.md` says how the
   desk works on the book.
 

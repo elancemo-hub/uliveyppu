@@ -53,3 +53,12 @@ suspected machine habits tested against the whole book.
 `checks/prose_markers.py`. `craft/the-sentence.md`: the desk's note on how
 the sentence is made in these books. `craft/why-the-machine-fails.md`: the
 desk's account of itself.
+
+## The earlier work
+
+`earlier-work/`: what the book already is. `earlier-work/README.md` is the
+desk's note: the lineage from the July screenplay to the Malayalam
+treatments of 7 and 12 December and the ChatGPT chat of 13 December, the
+book as it stands, what the treatments' prose does, what is settled and
+what is open. `earlier-work/readings/` holds one reading per stage;
+`earlier-work/sources/` the texts themselves, so the line numbers hold.

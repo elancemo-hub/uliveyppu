@@ -1,7 +1,8 @@
 # Voice
 
 The style of our own for the book. `charter.md` is the proposed version
-0.1, written by the desk from the study in `../research/` and not yet
+0.2, written by the desk from the study in `../research/` and revised
+against the earlier drafts in `../research/earlier-work/`, not yet
 accepted by Mo. It is short enough to read before a day's work.
 
 ## How the desk works on this book
