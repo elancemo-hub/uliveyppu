@@ -57,3 +57,30 @@ model comes with it; Shelby does not get Murray's Ireland.
 - **A motif returns at most three times and never in the same words.**
 - **The reader is ahead of the head.** The head is never cleverer than the
   reader about its own situation. Comedy and dread are the gap.
+
+## Two notes from Mo's outside reader, 17 December, on the three test chapters
+
+1. **The additive chain is one person's, not everyone's.** When any head
+   moved through a physical sequence the prose fell into the same "and…
+   and… and" cadence. From here: Arun and Bastin may keep the chain, it is
+   how a body works and how a man waits. Shelby's actions are clipped (he
+   is quick with his hands and slow only in his talk; the run is for the
+   pitch and the sum, never for opening a boot). Kayal's are observed and
+   paused (she watches herself do the thing; a full stop between the act
+   and the next act). Theresa's chain is the comma, not the "and". Anu's
+   actions are counted. The chorus has no bodies, only reports.
+2. **The aphoristic narrator is the writer's voice.** "A cook was a man
+   who after nineteen years still did not have the kitchen." "A hand held
+   out is a hand you put things in." "A suitcase facing the wrong way at a
+   kerb is a man who has not travelled." "Patients said things in order to
+   be smiled at and you did not smile." These rule-making sentences read
+   the same in every head. They go, or they go into a mouth as something
+   that person would say aloud, in that person's words. The test: could
+   this sentence sit unchanged in another head's chapter? Then it is the
+   writer's.
+
+Also from Mo the same day: **Boby is Tamil, not Malayali.** A Tamil
+household, settled in Kochi (Mattancherry, Thoppumpady side), which is
+why his Malayalam is Ernakulam market and why "he's from Kochi" is still
+true. Kayal's formulation calls him a Tamil boy from Kochi. Nobody on the
+coast knows he is from Kochi until the squall.

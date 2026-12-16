@@ -118,6 +118,15 @@ on the wire; the bike key on the nail; the red box; the pot on the
 coconut tree. "Antony's boy" three times, in three mouths. The sum is
 shown as arithmetic and never named.
 
+Two additions from Mo's outside reader on the test chapters (17
+December). The additive chain of "and … and … and" through a physical
+sequence belongs to Arun and Bastin; Shelby's acts are clipped, Kayal's
+are observed and paused, Theresa's run on commas, Anu's are counted. And
+no rule-making sentence in narration ("a hand held out is a hand you put
+things in", "a cook was a man who"): if a sentence could sit unchanged in
+another head's chapter it is the writer's, and it goes or goes into a
+mouth.
+
 ## The dialogue and the languages
 
 People speak to protect, conceal, obtain, evade, impress, comfort and

@@ -65,6 +65,14 @@ rule too, until Mo decides otherwise.
 
 ## Boby, from outside only
 
+Tamil, not Malayali (Mo, 17 December). A Tamil household settled in
+Kochi, Mattancherry or Thoppumpady side, a government school in Kaloor,
+an aunt's eve dinner at Palluruthy in 1991; then Bombay young, into
+Bore's office. His Malayalam is the market's because he grew up in it;
+his Tamil is the house's; his English is the one he made in Bombay. When
+Kayal thinks of him it is as a Tamil boy from Kochi who came with one bag
+and a good accent.
+
 Round, pleasant, spectacles, linen that cost money to look as if it had
 not, hands folded on his stomach, a cap that says nothing. He shakes hands
 with both of his. He pays exactly: three thousand pressed into a palm,
