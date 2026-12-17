@@ -25,4 +25,7 @@ Mo's own account, for Shelby's chapters. Facts, not prose.
 - Behind Arun's house, against the backwater, a lean-to roofed and walled with sheets: Arun's lathe.
 - No gate. In front of Shelby's house a blue tarpaulin stretched as a roof; the car is parked under it.
 - Sukumaran sir lives between Oliveppu and the highway: near Aroor, or Edakochi.
-- Still to ask Mo: where Theresa's house is, given the wire from her meter and her washing line.
+- There is no separate house for Shelby and another for his mother. In Kerala a family without money lives in one small house. Shelby, his mother Theresa and Solomon live together in the house opposite Arun's: a hall, one bedroom and a kitchen, three rooms in all, with a space behind the kitchen where they keep their other things. Separate houses and a car each is America, not here (Mo, 17 Dec).
+- Arun's house, though the rooms are small, has three bedrooms, a hall and a kitchen.
+- So the second draft's wire across the yard from the mother's meter to Shelby's own half-house is wrong, and every chapter that leans on it must change.
+- Oliveppu is very likely modelled on Olavipe, near Poochakkal, on the Kaithappuzha backwater, about fifty-five kilometres from Kochi airport (web, to confirm with Mo).
