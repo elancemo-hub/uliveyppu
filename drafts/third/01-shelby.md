@@ -13,3 +13,17 @@ The oldest of them laughed until he coughed, and set his glass down on the bumpe
 He took the bridge to Edakochi. Below him the backwater was still dark, and the canoes were already out on it, each with its small lamp, and on the far side St Lawrence’s stood white at the edge of the water with the lights on along its front. Shelby crossed himself going past it, the way his mother crossed herself passing any church, even the ones she said were too proud. Then the lanes, narrow and walled, and the Edakochi dogs, who knew the car and did not get up.
 
 Sukumaran sir was at the gate. He had on the shirt he wore for anything official, the bank, the doctor, and there was a line of talcum powder along the collar where he had put it on in the dark. ‘You’re early,’ he said. He said it every time. Shelby said yes, sir, and put the suitcase in the boot.
+
+At Kundannoor Shelby took the bypass, and past Vyttila the old man unzipped the bag on his lap and leaned forward between the seats with a red jeweller’s box open in his hand. A thin gold chain lay in it, for the little one in Bengaluru, who would be one on Sunday. Shelby said she would have it off her neck in a week. The old man laughed and said that was what her mother had said, and sat back, and looked at it a while longer before he closed the box.
+
+‘Did the money come back, sir?’
+
+‘The police gave us a number.’ He zipped the bag shut. ‘Not a phone number. A number for us, like at the ration shop. The constable said we were lucky. Ours was only three hundred and forty.’
+
+He had told Shelby the whole of it in September, on the way back from the bank at Kadavanthra, with his passbook open on his knee. There were ten of them who walked by the backwater every morning, retired men from Edakochi and Aroor, from St Lawrence’s out to the middle of the bridge and back and then tea at the stall, and in June a boy had started walking with them. He walked at their pace. He called them uncle, carried the subedar’s water bottle and listened to the professor, which nobody did. It was a month before he took out his phone. On it was a coin with a coconut tree on it. Crypto, uncle, he said. It only goes up.
+
+‘Thirty-one years in accounts,’ the old man had said from the back seat, ‘and I looked at that coconut tree and thought, these are our boys, doing something clever for once instead of going to the Gulf.’
+
+He put in twelve lakhs. Between the ten of them it came to two crores. In August the app stopped opening; you pressed it and it went round, he said, and drew the circle on his knee with one finger. The boy still came for the walk. He waved to them from the far end of the bridge, and once, when the subedar shouted at him, he came over and said, very politely, uncles, these are market conditions.
+
+That day Shelby had dropped him at his gate and then sat in the car at the end of the lane with the engine off for a long time, until one of the Edakochi dogs came and lay down in front of the wheel.
