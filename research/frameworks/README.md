@@ -122,6 +122,17 @@ The gap ChatGPT named and the desk accepts: no Indian literary novel
 inhabits the contemporary billionaire household from inside with sustained
 realism. That part of the Mumbai dossier is original observation, Mo's.
 
+## The second draft, judged (17 December)
+
+Two more rounds after the full second draft was read by Mo and three
+outside readers: `chatgpt-04-second-draft.md` (the notes and seven
+questions; a fourteen-week edit plan, later withdrawn) and
+`chatgpt-05-developmental-verdict.md` (eleven chapters and the facts in
+`evidence-17dec.txt`; the verdict). The desk's digest of both, with the
+corrections to its own synopsis, the three habits, the chapter register,
+and the authorship question, is `the-second-draft-verdict.md`. It
+supersedes the plan in this page's first sections wherever they differ.
+
 ## Where the desk disagrees or holds back
 
 ChatGPT's four disagreements with the eleven habits (the centre need not
