@@ -47,3 +47,15 @@ Shelby held it to his ear. First there was the tap running in the yard at the qu
 Shelby pressed the microphone, said okay, Paappa, four o’clock, and sent it.
 
 He had known since Sunday, when Ancy chechi rang his mother and his mother came out of the kitchen with the phone still held out in front of her, said Marayoor, Friday, your paappan, and went back in. Tomorrow they would sit across a desk from Fr Sijo, and Paappan would have the folder on his knee and not open it. Shelby put the phone face down on the seat.
+
+The queue moved slowly. At half past nine the app gave him a boy going to Kakkanad with a laptop bag, who spent the whole ride on the phone telling someone called Ashwin that it was not his fault, in an English Shelby could have spoken and chose not to. After Kakkanad nothing came. On days like this, when the app went quiet by eleven, Shelby either slept in the driver’s seat in some shade with his feet out of the window, or went to a friend’s AC workshop at Palarivattom and lent a hand for whatever it paid. Today he went to the workshop, and came away at four with a few hundred more than he had gone in with.
+
+At half past four the app gave him a nurse coming off a double shift at Aluva, going home to Poochakkal. She was asleep before the first signal with her bag held against her chest, and Shelby took the speed breakers so slowly that a scooter overtook him on the left with the rider looking in. At her gate he said madam, twice. She looked at him as though she had no idea where she was, then had every idea, paid, and went in.
+
+Poochakkal was ten minutes from home. The house was empty. He took the Horlicks bottle down from the top shelf and counted it at the kitchen table, put the day on top of it, the workshop money and the old man’s five-hundred, and counted the whole thing again, slower, as if it might come out different. The rest of the day was in the app, and the app paid on Thursday. He was short by two thousand and a little more. The junction was fifteen minutes away.
+
+He had put up the ceiling fans in the Poochakkal bakery in August, and in August the bakery man had said next month. He was dragging his shutter down for the evening when the car stopped in front of him, and he saw who it was and stopped dragging.
+
+‘Chetta, the fans.’
+
+The bakery man looked at him for a long moment, went in behind the counter and came back with two thousand in five-hundreds. The rest in bread, he said. Shelby laughed, took the money and left the bread. What was still missing he had in coins in the door pocket, from the tolls, and he counted them at the signal with the indicator going.
