@@ -47,3 +47,23 @@ Bastin said the boy put it in the tin, and his father said with the marbles, and
 In the next room the chembu stopped.
 
 His father stopped too. Bastin waited for the sound of the lid. It did not come.
+
+Bastin asked what happened to the boy.
+
+‘Died.’
+
+He asked if the boy died with the stone.
+
+‘With nothing.’
+
+Bastin thought about it. The stone had been in the tin the whole time, with the marbles, and the people with the lamps had gone up and down the river past it, looking. And the boy never knew what it was worth. If he didn’t know, then it was only a stone in a tin. What had he got, keeping it?
+
+‘The boy was stupid,’ he said.
+
+His father laughed, and the laugh turned into the cough, and the cough went on until his mother said one word from the next room, only his name, and it stopped. He reached out and turned the lamp down until the flame was a blue bead, and then nothing.
+
+The chembu began again, the big one and the two inside it, and then the lids.
+
+In the dark Bastin said, ‘Appa. Where’s the stone now?’
+
+‘Sleep,’ said his father.
