@@ -19,3 +19,11 @@ His father coughed. On Sundays Looyi stood at the front of a rented room in the 
 It was not the tiger. Bastin let that go and asked which river, and his father was quiet long enough for a lid to go down in the next room before he said the Pambar.
 
 Bastin knew the Pambar. It ran past the bottom of their land, brown in the rains and clear now, and he was not allowed into it past his knees.
+
+‘He was playing by the water and he found a stone. A dirty thing, the kind you’d throw at a crow.’
+
+Bastin wanted to know if he threw it at a crow.
+
+‘He kept it. Don’t ask me why. He put it in a tin with his marbles.’ His father stopped. ‘Lord. Those marbles weren’t mine.’
+
+Bastin asked what, and his father said nothing, and told him to listen.

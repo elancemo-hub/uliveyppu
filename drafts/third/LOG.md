@@ -15,3 +15,4 @@ Standing decisions:
 | P | 4 | "Appa. Story." volley refused (Mo: a machine, not natural). Told: the tiger one, the goat put back if skipped |
 | P | 5 | Narrator joke ("the rest of the luggage") and button ("He answered to both") cut |
 | P | 6–8 | "Which river?" / "The Pambar." told; the pause measured by a lid in the next room, not judged by the narrator |
+| P | 9–12 | Triplet cut to one image; the crow question and "What?"/"Nothing" told; the slip "Those marbles weren’t mine" kept as speech, nearly alone |
