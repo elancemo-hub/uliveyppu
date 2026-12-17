@@ -29,3 +29,12 @@ Mo's own account, for Shelby's chapters. Facts, not prose.
 - Arun's house, though the rooms are small, has three bedrooms, a hall and a kitchen.
 - So the second draft's wire across the yard from the mother's meter to Shelby's own half-house is wrong, and every chapter that leans on it must change.
 - Oliveppu is very likely modelled on Olavipe, near Poochakkal, on the Kaithappuzha backwater, about fifty-five kilometres from Kochi airport (web, to confirm with Mo).
+
+## Kerala facts from the paragraph room (Mo, 17–18 Dec)
+
+- A cab driver wears chappals: no socks, no shoes. Cash at home is kept in an old Horlicks bottle on the top shelf.
+- Nobody wears a jacket. A man waiting on a bike wears a shirt; an agent carries cash in a small bag across his chest.
+- At midday a driver is far from home. He sleeps in the car in some shade with his feet out of the window, or sits at a friend's workshop and lends a hand for a little money.
+- The WhatsApp lottery: the agent sends a photo of the ticket numbers, the buyer pays by GPay, and the agent keeps the paper ticket in case it wins. Shelby buys two or three hundred rupees' worth at a time; some weeks he wins one or two thousand, once five thousand.
+- A man of Bastin's age sends voice notes, not typed messages, and Bastin calls Shelby "da", never "mone" (and neither belongs in the English narration).
+- Sukumaran is retired and comfortable: he flies, the gold for his granddaughter is bought, no cloth bag. His share of the ten walkers' two crores was twelve lakhs. The walk is by the backwater at Edakochi, not Marine Drive.

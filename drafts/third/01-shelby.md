@@ -59,3 +59,13 @@ He had put up the ceiling fans in the Poochakkal bakery in August, and in August
 ‘Chetta, the fans.’
 
 The bakery man looked at him for a long moment, went in behind the counter and came back with two thousand in five-hundreds. The rest in bread, he said. Shelby laughed, took the money and left the bread. What was still missing he had in coins in the door pocket, from the tolls, and he counted them at the signal with the indicator going.
+
+The man was at the Poochakkal junction, by the bus shelter, with his Pulsar on its stand and the lottery board strapped across the pillion, Karunya, Sthree Sakthi, Win-Win, a row of them pegged up like washing. He sold tickets there every evening, and on the first of the month he also collected for Lona. He was older than Shelby had expected the first time, with reading glasses on a string round his neck and a cough he apologised for. In May a fisherman from Panavally had been late with Lona twice, and Shelby had seen his face at church the Sunday after.
+
+Shelby gave him the envelope. He put it into the small bag across his chest without counting it; he never counted it. He asked how Shelby’s amma was, and Shelby said fine and asked after his knee, and for a minute they were two men talking at a bus stop.
+
+Shelby bought his tickets from him too, the WhatsApp way. The man sent a photo of the numbers, Shelby sent what he could by GPay, and if a number came up the man kept the paper ticket for him. Most weeks nothing came, and some weeks enough came to keep him sending; once, in July, five thousand. Today there was nothing to send, and the man saw him not reach for his phone. He took out his own, and Shelby’s buzzed in his pocket: a photo of a Karunya, the numbers held up to the light of the bus shelter.
+
+‘Next month,’ he said. ‘Pay me with the rest.’
+
+Shelby laughed, and drove home.
