@@ -31,3 +31,5 @@ Standing decisions:
 | 1 | 4–6 | The dawn junction: the tea shop itself pulled back (a cliché in this book, Mo); the drivers' argument over a dead man's debts kept; "her" made "the widow" (Mo). The call: plain, no exact time, no fragment label (Mo: "this is AI writing"); Shelby knows from the voice |
 | 1 | 7 | The bridge to Edakochi, the canoes, St Lawrence's; Shelby crosses himself (Mo: his character; bring it back now and then) |
 | 1 | 8 | Sukumaran at the gate: one living detail (talcum on the collar), "You're early" every time. Mo: the gate inventory was "a dead sentence" |
+| P | revise | Outside reader (17 Dec), Mo: yes to all. "The boy was stupid" now follows a child's picture, not adult reasoning ("and the boy not knowing"), which also removes the logic gap with "a man saw it"; two of Bastin's lines heard direct (the crow, the elephants); "Nor do I" cut to three words |
+| 1 | revise | Same reader: the opening was recording every movement. Coconut cut; the grove folded into paragraph 2; the karappan story moved out (held.md, for Theresa's chapter, in her voice), one line of the saint kept; "Sukumaran sir was at the gate" named |

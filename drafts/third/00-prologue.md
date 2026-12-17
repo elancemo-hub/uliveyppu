@@ -22,7 +22,7 @@ Bastin knew the Pambar. It ran past the bottom of their land, brown in the rains
 
 ‘He was playing by the water and he found a stone. A dirty thing, the kind you’d throw at a crow.’
 
-Bastin wanted to know if he threw it at a crow.
+‘Did he throw it at a crow?’
 
 ‘He kept it. Don’t ask me why. He put it in a tin with his marbles.’ His father stopped. ‘Lord. Those marbles weren’t mine.’
 
@@ -30,7 +30,7 @@ Bastin asked what, and his father said nothing, and told him to listen.
 
 ‘Before there were people. Before there were hills.’
 
-Before elephants, Bastin said, and his father said before elephants.
+‘Before elephants?’ Bastin said, and his father said before elephants.
 
 ‘God took some stones and put them down deep, where it’s dark and nobody goes. That’s where He keeps the good things. At the bottom, by themselves.’
 
@@ -56,7 +56,7 @@ He asked if the boy died with the stone.
 
 ‘With nothing.’
 
-Bastin thought about it. The stone had been in the tin the whole time, with the marbles, and the people with the lamps had gone up and down the river past it, looking. And the boy never knew what it was worth. If he didn’t know, then it was only a stone in a tin. What had he got, keeping it?
+Bastin thought about the stone lying in the tin with the marbles, and the people with their lamps going up and down the river, and the boy not knowing.
 
 ‘The boy was stupid,’ he said.
 
@@ -64,7 +64,7 @@ His father laughed, and the laugh turned into the cough, and the cough went on u
 
 Bastin said he didn’t like that story.
 
-‘Nor do I,’ his father said, and then, after a while, that he had never been able to forget it either.
+‘Nor do I,’ his father said.
 
 He reached out and turned the lamp down until the flame was a blue bead, and then nothing.
 
