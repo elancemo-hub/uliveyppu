@@ -1,0 +1,13 @@
+# Third draft: the paragraph room
+
+Mo's method, 17 December 2026: the desk shows one paragraph of the second draft at a time with its problem and a proposal; Mo says yes or no; the approved text goes into the chapter file here. Mo's own sentence-by-sentence rework comes last, on this text.
+
+Standing decisions:
+- The prologue stays at the front (Mo, 17 Dec). Everywhere it is evident the stone is a diamond, cut.
+- Indian English: no British seasons ("summer"). The Malayalam word for the thing, unglossed; the sentence around it carries the meaning (Mo, 17 Dec).
+
+| Ch | Para | Decision |
+|---|---|---|
+| P | 1 | Kept as written |
+| P | 2 | Antony given a line: moved to the veranda when the school closed in March, the week he turned seventeen, nothing said. "Summer" refused: not Indian English (Mo) |
+| P | 3 | "pots" refused (Mo); "chembu", no gloss (Mo). Runs through: "the chembu stopped", "The chembu began again" |
