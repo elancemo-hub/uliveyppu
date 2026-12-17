@@ -93,8 +93,11 @@ who will not make it a story, and he goes out of the gate. Her disaster is
 the bike key passing from Shelby's hand to Arun's. Her act: "I didn't come
 with you. I came away from there."
 
-**Boby.** Never entered. Situation: Bore's heir, over-smart, cheating the
-house that made him, with a ship that will not stop. Goal: out, with the
+**Boby.** Never entered. Tamil, from a Tamil household settled in Kochi
+(Mo, 17 December), which is why his Malayalam is Ernakulam market and
+why the doctor can say "he's from Kochi" and be right. Situation: Bore's
+heir, over-smart, cheating the house that made him, with a ship that will
+not stop. Goal: out, with the
 children and whatever the pouch holds. Opponent: Bore, never seen, a hand
 on a chair arm; and Jacob sir, who is somebody's. Boby's disasters are the
 ship, the squall, the empty pouch. He pays everyone exactly and nobody

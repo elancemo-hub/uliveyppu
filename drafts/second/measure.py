@@ -3,20 +3,24 @@
 
 Usage: python3 -I drafts/second/measure.py drafts/second/07-shelby.md [...]
 
-Prints words, sentences, and how many narration sentences are identical
-(case and punctuation ignored) to a sentence of
-research/story/merged-version-16dec.md. Spoken lines (starting with a
-quotation mark) are counted apart, because they are canon and carry over.
+Speech (anything inside ‘…’, '…' or "…") is stripped out before the
+narration is split into sentences, because the spoken lines are canon and
+carry over. Then: how many narration sentences (four words or more) are
+identical, case and punctuation ignored, to a narration sentence of
+research/story/merged-version-16dec.md; and how many spoken spans are
+identical to a spoken span there.
 """
 import re, sys, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MERGED = os.path.join(HERE, "..", "..", "research", "story", "merged-version-16dec.md")
+# A ’ between two letters (that’s, he’ll) is an apostrophe, not a closing quote.
+QUOTE = re.compile(r"‘(?:[^’]|(?<=[A-Za-z])’(?=[A-Za-z]))*’|“[^”]*”|\"[^\"]*\"|(?<![A-Za-z])'(?:[^'\n]|(?<=[A-Za-z])'(?=[A-Za-z]))*'(?![A-Za-z])")
 
 
-def sents(t):
+def split(t):
     t = t.replace("\n", " ")
-    parts = re.split(r"(?<=[.!?…])\s+(?=[A-Z‘“'\"])", t)
+    parts = re.split(r"(?<=[.!?…])\s+(?=[A-Z])", t)
     return [re.sub(r"\s+", " ", p).strip() for p in parts if len(p.split()) >= 4]
 
 
@@ -24,16 +28,22 @@ def norm(s):
     return re.sub(r"[^a-z0-9 ]", "", s.lower())
 
 
+def parts(t):
+    speech = [norm(q) for q in QUOTE.findall(t) if len(q.split()) >= 3]
+    narr = split(QUOTE.sub(" ", t))
+    return speech, narr
+
+
 def main(paths):
-    ms = set(norm(s) for s in sents(open(MERGED, encoding="utf-8").read()))
+    m_speech, m_narr = parts(open(MERGED, encoding="utf-8").read())
+    m_speech, m_narr = set(m_speech), set(norm(s) for s in m_narr)
     for p in paths:
         t = open(p, encoding="utf-8").read()
-        ss = sents(t)
-        same = [s for s in ss if norm(s) in ms]
-        spoken = [s for s in same if s[0] in "‘\"'“"]
-        narr = len(same) - len(spoken)
-        print(f"{os.path.basename(p)}: {len(t.split())} words, {len(ss)} sentences, "
-              f"narration identical {narr} ({100*narr//max(1,len(ss))}%), spoken identical {len(spoken)}")
+        speech, narr = parts(t)
+        same_n = sum(1 for s in narr if norm(s) in m_narr)
+        same_s = sum(1 for s in speech if s in m_speech)
+        print(f"{os.path.basename(p)}: {len(t.split())} words; narration {len(narr)} sentences, "
+              f"identical {same_n} ({100*same_n//max(1,len(narr))}%); speech {len(speech)} spans, identical {same_s}")
 
 
 if __name__ == "__main__":

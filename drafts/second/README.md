@@ -32,5 +32,15 @@ Two proposals are in these pages and are Mo's to refuse: Arun's chapters
 in the present tense; and the show Ishita is on called Sea Facing in
 every chapter (the merged text has two names for it).
 
-Nothing here is in the Google Doc of the first draft. These three are in a
-second Doc, "Oliveppu_C_V2", so the two can be read side by side.
+Nothing here is in the Google Doc of the first draft. These three were put
+in a second Doc, "Oliveppu_C_V2", so the two could be read side by side.
+
+## The full draft, 17 December
+
+Mo, after the test and an outside reader's two notes (the additive "and"
+chain was the same in every head; rule-making narrator lines read as the
+author's voice): "yes, can you complete the full draft?" All twenty-nine
+chapters are here, assembled by `assemble.py` into
+`oliveppu-second-draft.md` (81,201 words) and in the Google Doc
+"Oliveppu_C_V3". `PROGRESS.md` has the per-chapter measures, the heads'
+rhythm compared, and the story decisions the writers took.
