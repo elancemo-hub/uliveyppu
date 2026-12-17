@@ -19,3 +19,4 @@ Standing decisions:
 | P | 13–18 | Diamond geology cut (heat, blackening, the well of fire, nothing burnt); "the good things" only. Mist-as-fire gone; Bastin checks the window instead. Volleys told; triplet cut |
 | P | 19–22 | No digging (Mo); no "God’s stone" label, which reads like a product in English (Mo). The people’s belief instead: God had let one of His stones come up; lamps on the river; "where God had been careless" |
 | P | 23–32 | Child’s questions told; father’s answers spoken. Mo: the child must ask himself whether the boy knew what it was worth, and what he got by keeping it; that thought now leads to "The boy was stupid". Kitchen returns, not as an exact copy. PROLOGUE DONE |
+| P | 20, 29–30 | Mo, from his October treatment: the search made clear (where there was one there would be more; turning over every stone); Bastin did not like the story, nor did Looyi, who has never been able to forget it |

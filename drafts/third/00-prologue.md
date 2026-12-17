@@ -42,7 +42,7 @@ He asked why God put them there.
 
 Bastin said the boy put it in the tin, and his father said with the marbles, and Bastin asked what happened then.
 
-‘Then a man saw it, and told another man.’ His father dropped his voice for this part, the way he did on Sundays for the part about the city on fire. ‘The word went down the river that God had let one of His stones come up. People left their fields to come. They walked the river at night with lamps, looking for the place where God had been careless, and the town filled up with them until there was nowhere to sleep. Like the night at—’
+‘Then a man saw it, and told another man.’ His father dropped his voice for this part, the way he did on Sundays for the part about the city on fire. ‘The word went down the river that God had let one of His stones come up, and where there was one there would be more. People came from everywhere. They left their fields and came and walked the river at night with lamps, turning over every stone in it, looking for the place where God had been careless, and the town filled up with them until there was nowhere to sleep. Like the night at—’
 
 In the next room the chembu stopped.
 
@@ -60,7 +60,13 @@ Bastin thought about it. The stone had been in the tin the whole time, with the 
 
 ‘The boy was stupid,’ he said.
 
-His father laughed, and the laugh turned into the cough, and the cough went on until his mother said one word from the next room, only his name, and it stopped. He reached out and turned the lamp down until the flame was a blue bead, and then nothing.
+His father laughed, and the laugh turned into the cough, and the cough went on until his mother said one word from the next room, only his name, and it stopped.
+
+Bastin said he didn’t like that story.
+
+‘Nor do I,’ his father said, and then, after a while, that he had never been able to forget it either.
+
+He reached out and turned the lamp down until the flame was a blue bead, and then nothing.
 
 The chembu began again, the big one and the two inside it, and then the lids.
 
