@@ -8,6 +8,9 @@ Standing decisions:
 - Narration carries most of it; speech only where it matters; no line of speech that sounds like a slogan. The clipped two-word volley is a machine shape (Mo, 17 Dec).
 - Every scene opens in one particular moment, in a body, never on a habit or a summary of the person. Oliveppu is always in the scene: the sand, the coconut grove path, the backwater, where the houses stand (Mo, 17 Dec).
 - Pronouns never unclear: name the speaker when two men are present. "Kayal" is a person, never the word for water: say backwater (Mo, 17 Dec).
+- Before writing any paragraph, check how the eight books handle the same kind of moment and build the sentence from that (Mo, 17 Dec: sentences made without the books come out as AI writing).
+- Shelby crosses himself passing a church, as his mother does; bring it back now and then, never in the same words (Mo, 17 Dec).
+- The live text is the "Third draft" tab of Oliveppu_C_V1; Mo reads and may edit there. Append only; never rewrite the tab wholesale.
 
 | Ch | Para | Decision |
 |---|---|---|
@@ -25,3 +28,6 @@ Standing decisions:
 | 1 | 1 | Opening rebuilt (Mo): not a CV, not a habit ("once upon a time"); one particular morning, in his body, so the reader feels it happen. Shelby established before the father trick. No "engineer" (nobody calls him that). No gate. Cold sand, Anu's cycle under the tarpaulin, the backwater. Mo: "Now we are talking" |
 | 1 | 2 | Marti Punyalan of Kallanchery (local name, Mo), through Shelby's body: the karappan at one, the church's water, his mother's telling. Passed; Mo not fully satisfied. Rejected before it: the lights-off car (absurd, Mo: he just starts the car); the saint as a block of facts (not organic, Mo) |
 | 1 | 3 | Out through the coconut grove, the coconut in the rut, the backwater air. Passed |
+| 1 | 4–6 | The dawn junction: the tea shop itself pulled back (a cliché in this book, Mo); the drivers' argument over a dead man's debts kept; "her" made "the widow" (Mo). The call: plain, no exact time, no fragment label (Mo: "this is AI writing"); Shelby knows from the voice |
+| 1 | 7 | The bridge to Edakochi, the canoes, St Lawrence's; Shelby crosses himself (Mo: his character; bring it back now and then) |
+| 1 | 8 | Sukumaran at the gate: one living detail (talcum on the collar), "You're early" every time. Mo: the gate inventory was "a dead sentence" |
