@@ -39,3 +39,11 @@ Bastin lifted his head and looked at the window. The mist was still there.
 He asked why God put them there.
 
 ‘Because He is God and He doesn’t explain Himself to small boys. Then it rained. For years and years. The hills came down a bit at a time and the river rolled the pieces along, longer than you’ve been alive, longer than I’ve been alive. And one day it put one of them down at the boy’s feet.’
+
+Bastin said the boy put it in the tin, and his father said with the marbles, and Bastin asked what happened then.
+
+‘Then a man saw it, and told another man.’ His father dropped his voice for this part, the way he did on Sundays for the part about the city on fire. ‘The word went down the river that God had let one of His stones come up. People left their fields to come. They walked the river at night with lamps, looking for the place where God had been careless, and the town filled up with them until there was nowhere to sleep. Like the night at—’
+
+In the next room the chembu stopped.
+
+His father stopped too. Bastin waited for the sound of the lid. It did not come.
