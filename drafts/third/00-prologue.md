@@ -27,3 +27,15 @@ Bastin wanted to know if he threw it at a crow.
 ‘He kept it. Don’t ask me why. He put it in a tin with his marbles.’ His father stopped. ‘Lord. Those marbles weren’t mine.’
 
 Bastin asked what, and his father said nothing, and told him to listen.
+
+‘Before there were people. Before there were hills.’
+
+Before elephants, Bastin said, and his father said before elephants.
+
+‘God took some stones and put them down deep, where it’s dark and nobody goes. That’s where He keeps the good things. At the bottom, by themselves.’
+
+Bastin lifted his head and looked at the window. The mist was still there.
+
+He asked why God put them there.
+
+‘Because He is God and He doesn’t explain Himself to small boys. Then it rained. For years and years. The hills came down a bit at a time and the river rolled the pieces along, longer than you’ve been alive, longer than I’ve been alive. And one day it put one of them down at the boy’s feet.’
