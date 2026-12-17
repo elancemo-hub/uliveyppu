@@ -13,3 +13,9 @@ In the next room his mother was putting the chembu away. She did it the same way
 Bastin asked for the tiger one. He knew it all the way through, and if his father skipped the part with the goat he would put it back. His father told him to sleep, and Bastin asked again.
 
 His father coughed. On Sundays Looyi stood at the front of a rented room in the town and told forty people what God wanted from them. The other six days the town still called him Kallan Looyi, the name that had come up the ghat road with him from Thrissur, and he answered to it.
+
+‘There was a boy,’ his father said. ‘A poor boy. By a river.’
+
+It was not the tiger. Bastin let that go and asked which river, and his father was quiet long enough for a lid to go down in the next room before he said the Pambar.
+
+Bastin knew the Pambar. It ran past the bottom of their land, brown in the rains and clear now, and he was not allowed into it past his knees.
