@@ -27,3 +27,11 @@ He had told Shelby the whole of it in September, on the way back from the bank a
 He put in twelve lakhs. Between the ten of them it came to two crores. In August the app stopped opening; you pressed it and it went round, he said, and drew the circle on his knee with one finger. The boy still came for the walk. He waved to them from the far end of the bridge, and once, when the subedar shouted at him, he came over and said, very politely, uncles, these are market conditions.
 
 That day Shelby had dropped him at his gate and then sat in the car at the end of the lane with the engine off for a long time, until one of the Edakochi dogs came and lay down in front of the wheel.
+
+At the departures kerb Shelby had the suitcase out and standing on its wheels before the old man had found his door handle. Shelby’s phone buzzed as the old man came round the back of the car: the fare, by GPay. Then the old man’s hand went to his shirt pocket, and Shelby was already shaking his head.
+
+‘You’ve paid, sir. It just came.’
+
+‘This isn’t from me.’ He folded the note small and pushed it into Shelby’s shirt pocket, close enough that Shelby could smell the talcum, and patted it twice. ‘It’s from her. She’s one on Sunday.’
+
+Shelby let it stay. A policeman blew his whistle at the car behind them. The old man went in through the glass with the suitcase, and at the scanner he turned, found Shelby, and lifted his hand a few inches off the handle. Shelby lifted his.
