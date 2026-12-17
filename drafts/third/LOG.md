@@ -6,6 +6,8 @@ Standing decisions:
 - The prologue stays at the front (Mo, 17 Dec). Everywhere it is evident the stone is a diamond, cut.
 - Indian English: no British seasons ("summer"). The Malayalam word for the thing, unglossed; the sentence around it carries the meaning (Mo, 17 Dec).
 - Narration carries most of it; speech only where it matters; no line of speech that sounds like a slogan. The clipped two-word volley is a machine shape (Mo, 17 Dec).
+- Every scene opens in one particular moment, in a body, never on a habit or a summary of the person. Oliveppu is always in the scene: the sand, the coconut grove path, the backwater, where the houses stand (Mo, 17 Dec).
+- Pronouns never unclear: name the speaker when two men are present. "Kayal" is a person, never the word for water: say backwater (Mo, 17 Dec).
 
 | Ch | Para | Decision |
 |---|---|---|
@@ -20,3 +22,4 @@ Standing decisions:
 | P | 19–22 | No digging (Mo); no "God’s stone" label, which reads like a product in English (Mo). The people’s belief instead: God had let one of His stones come up; lamps on the river; "where God had been careless" |
 | P | 23–32 | Child’s questions told; father’s answers spoken. Mo: the child must ask himself whether the boy knew what it was worth, and what he got by keeping it; that thought now leads to "The boy was stupid". Kitchen returns, not as an exact copy. PROLOGUE DONE |
 | P | 20, 29–30 | Mo, from his October treatment: the search made clear (where there was one there would be more; turning over every stone); Bastin did not like the story, nor did Looyi, who has never been able to forget it |
+| 1 | 1 | Opening rebuilt (Mo): not a CV, not a habit ("once upon a time"); one particular morning, in his body, so the reader feels it happen. Shelby established before the father trick. No "engineer" (nobody calls him that). No gate. Cold sand, Anu's cycle under the tarpaulin, the backwater. Mo: "Now we are talking" |
