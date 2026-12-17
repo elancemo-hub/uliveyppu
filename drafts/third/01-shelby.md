@@ -35,3 +35,7 @@ At the departures kerb Shelby had the suitcase out and standing on its wheels be
 ‘This isn’t from me.’ He folded the note small and pushed it into Shelby’s shirt pocket, close enough that Shelby could smell the talcum, and patted it twice. ‘It’s from her. She’s one on Sunday.’
 
 Shelby let it stay. A policeman blew his whistle at the car behind them. The old man went in through the glass with the suitcase, and at the scanner he turned, found Shelby, and lifted his hand a few inches off the handle. Shelby lifted his.
+
+At the rank under the pillars the app put Shelby in the queue for a ride back into the city, a long way down it, behind the cars that had been there since four. He went round to the drivers’ canteen behind the taxi bay, where they ate standing up, had puttu and kadala and a tea, and came back and sat in the car with the windows down. Then he took the note out of his pocket and opened it on his knee. A five-hundred, folded so small it kept the shape. He put it in his wallet behind his licence.
+
+It was the first of the month. At six this evening a man on a Pulsar would be waiting at the Poochakkal junction with his helmet on the tank, as he had been on the first of every month since February. How is your amma, he would say. Shelby would give him the envelope, and he would put it inside his jacket without counting it, and ask again how Shelby’s amma was, and ride away. Fifteen thousand. In the old Horlicks bottle on the top shelf at home there was a little over half of it, and it was not yet eight.
