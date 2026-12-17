@@ -9,3 +9,7 @@ After dark the mist came down off the hills and stood in the yard like a cow tha
 The lamp was on the stool. His father lay beside him under the blanket, smelling of beedi and of the jaggery shed, where he had spent the afternoon arguing with a man about the price of cane he had not yet cut. His brother Antony was out on the veranda. He had moved out there when the school closed in March, the week he turned seventeen, with his mat and nothing said to anybody, and from the bed Bastin could hear him snoring like a man of forty.
 
 In the next room his mother was putting the chembu away. She did it the same way every night: the big one first, then the two that fitted inside it, then the lids. Bastin could have told you, without looking, which lid she was holding.
+
+Bastin asked for the tiger one. He knew it all the way through, and if his father skipped the part with the goat he would put it back. His father told him to sleep, and Bastin asked again.
+
+His father coughed. On Sundays Looyi stood at the front of a rented room in the town and told forty people what God wanted from them. The other six days the town still called him Kallan Looyi, the name that had come up the ghat road with him from Thrissur, and he answered to it.

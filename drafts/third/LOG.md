@@ -5,9 +5,12 @@ Mo's method, 17 December 2026: the desk shows one paragraph of the second draft 
 Standing decisions:
 - The prologue stays at the front (Mo, 17 Dec). Everywhere it is evident the stone is a diamond, cut.
 - Indian English: no British seasons ("summer"). The Malayalam word for the thing, unglossed; the sentence around it carries the meaning (Mo, 17 Dec).
+- Narration carries most of it; speech only where it matters; no line of speech that sounds like a slogan. The clipped two-word volley is a machine shape (Mo, 17 Dec).
 
 | Ch | Para | Decision |
 |---|---|---|
 | P | 1 | Kept as written |
 | P | 2 | Antony given a line: moved to the veranda when the school closed in March, the week he turned seventeen, nothing said. "Summer" refused: not Indian English (Mo) |
 | P | 3 | "pots" refused (Mo); "chembu", no gloss (Mo). Runs through: "the chembu stopped", "The chembu began again" |
+| P | 4 | "Appa. Story." volley refused (Mo: a machine, not natural). Told: the tiger one, the goat put back if skipped |
+| P | 5 | Narrator joke ("the rest of the luggage") and button ("He answered to both") cut |
